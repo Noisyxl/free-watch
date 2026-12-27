@@ -8,7 +8,7 @@ Independent site, not connected to Netflix or Disney. It never asks for a passwo
 
 ## How the guide opens
 
-1. The visitor pastes a link to any X post.
+1. The visitor pastes the link to the post in `POST` (in `data.js`).
 2. The visitor follows the account in `FOLLOW` (in `data.js`).
 
 Without X keys the guide opens when the visitor comes back from X. That does not prove the follow.
