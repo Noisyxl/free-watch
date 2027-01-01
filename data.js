@@ -1,7 +1,4 @@
-// FOLLOW: the X account the visitor follows to open the guide.
-const FOLLOW='Sprytixl',CHECKED='27 Dec 2026';
-// The post for step 1. Only a link to this post opens step 2.
-const POST='https://x.com/Sprytixl/status/2137324216815104449';
+const CHECKED='27 Dec 2026';
 const LANDS=[['us','US'],['uk','UK'],['pl','Poland'],['xx','Other']];
 // c countries, s services (n Netflix, d Disney+), z 1 = nothing extra to pay, k short name, b badge, t title, g what you get, need, st steps, x the catch, u link, end last day
 const WAYS=[
